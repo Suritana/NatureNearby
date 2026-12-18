@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Природа рядом</string>
+    <string name="back">Назад</string>
+
+    <string name="nav_feed">Лента</string>
+    <string name="nav_search">Виды</string>
+    <string name="nav_favorites">Избранное</string>
+
+    <string name="all_taxa">Все</string>
+    <string name="choose_region">Выбрать регион</string>
+    <string name="unknown_species">Неизвестный вид</string>
+    <string name="add_favorite">Добавить в избранное</string>
+    <string name="remove_favorite">Убрать из избранного</string>
+    <string name="retry">Повторить</string>
+
+    <string name="feed_empty">Наблюдений не найдено</string>
+    <string name="feed_empty_hint">Попробуйте другой регион или группу организмов</string>
+    <string name="feed_loading_more">Загружаем ещё…</string>
+
+    <string name="error_no_network">Нет подключения к интернету</string>
+    <string name="error_rate_limited">Слишком много запросов. Подождите минуту и повторите</string>
+    <string name="error_http">Ошибка сервера (%1$d)</string>
+    <string name="error_parsing">Не удалось прочитать ответ сервера</string>
+    <string name="error_unknown">Что-то пошло не так</string>
+
+    <string name="detail_observer">Наблюдатель</string>
+    <string name="detail_date">Дата</string>
+    <string name="detail_place">Место</string>
+    <string name="detail_coordinates">Координаты</string>
+    <string name="detail_quality">Статус</string>
+    <string name="quality_research">Подтверждено сообществом</string>
+    <string name="quality_needs_id">Нужна идентификация</string>
+    <string name="quality_casual">Не проверено</string>
+    <string name="detail_not_found">Наблюдение не найдено</string>
+    <string name="open_in_inaturalist">Открыть на iNaturalist</string>
+    <string name="about_species">О виде</string>
+
+    <string name="search_hint">Название вида</string>
+    <string name="search_clear">Очистить</string>
+    <string name="search_prompt">Введите название растения, птицы, насекомого…</string>
+    <string name="search_no_results">Ничего не найдено</string>
+    <string name="species_observations_count">Наблюдений на iNaturalist: %1$d</string>
+    <string name="species_no_summary">Описание недоступно</string>
+    <string name="species_photo_credit">Фото: %1$s</string>
+    <string name="species_open_wikipedia">Читать в Википедии</string>
+
+    <string name="favorites_empty">Пока ничего не сохранено</string>
+    <string name="favorites_empty_hint">Нажмите на сердечко у наблюдения, чтобы смотреть его без интернета</string>
+</resources>
